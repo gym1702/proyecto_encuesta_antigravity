@@ -1,0 +1,7 @@
+# Configuración del proyecto
+prompt.txt
+imagen_base_datos.png
+
+# Otras exclusiones estándar
+.DS_Store
+*.log
